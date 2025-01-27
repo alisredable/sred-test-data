@@ -1,3 +1,4 @@
 Prototype sensor-fusion pipeline for perception
 Cut perception-loop latency 40% via batched inference
 Investigate grasp failures on deformable objects
+Adaptive grasp controller v1 (model-free RL)
