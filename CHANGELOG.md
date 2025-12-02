@@ -4,3 +4,4 @@ Investigate grasp failures on deformable objects
 Adaptive grasp controller v1 (model-free RL)
 Domain randomization to close the sim-to-real gap
 Failure-recovery policy for slipped grasps
+Reward shaping experiments; ablation study
